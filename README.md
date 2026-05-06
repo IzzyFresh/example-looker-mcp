@@ -61,7 +61,25 @@ gcloud run deploy looker-mcp \
 
 ---
 
-## How to Register in MCP Inventory (Gemini Enterprise)
+## How to Register in Vertex AI Agent Platform (MCP Inventory)
+
+To register this MCP server in the Vertex AI Agent Platform inventory:
+
+1.  Go to the [Vertex AI Agent Builder](https://console.cloud.google.com/vertex-ai/generative/ai/agent-builder/tools) page in the Google Cloud Console.
+2.  Click **Tools** in the left navigation menu.
+3.  Click **+ Create** at the top of the page.
+4.  Select **MCP Server** as the tool type.
+5.  Fill in the tool details:
+    *   **Tool name**: `looker_conversational_analytics`
+    *   **Description**: Ask natural language questions about Looker data.
+    *   **MCP Server URL**: `https://<your-cloud-run-url>/mcp`
+6.  Configure **Authentication** (if your Cloud Run service is secured):
+    *   Select the appropriate authentication method (e.g., OIDC) to allow the platform to call your server.
+7.  Click **Create**. The tool is now registered in your project's MCP Inventory and can be used by your AI agents.
+
+---
+
+## How to Register in Gemini Enterprise
 
 To make this server available to your agents in Gemini Enterprise:
 
